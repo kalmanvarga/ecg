@@ -1,0 +1,24 @@
+# v4.0 four-electron cell results (E per atom, Ha)
+test  product check  E2e(L=24)=-5.8339936549E-01  E4e(L=24)=-0.5833995588  (10 s)
+artefact table: ne/artefact.dat
+grow12  L4=12 d=1.4  product(M=16): -0.5861002049  n=450 n_k=9: -0.5867944000  n_k=17: -0.5867944000  (1606 s)
+grow76  L4=7.6 equidistant  2e(M=12): -5.7279890920E-01  product: -0.5521827255  n=500 n_k=9: -1.0448150426  n_k=17:   (4730 s)
+fix76  L4=7.6 equidistant  reload: -0.5707200441  n=800 n_k=9: -0.5717750985  n_k=17: -0.5725100837  (4167 s)
+dim38  L4=7.6 d=1.5  2e(M=16): -5.8165966650E-01  product: -0.5741945786  n=600 n_k=9: -0.5801380506  n_k=17: -0.5801532556  (2122 s)
+lscan4 table: ne/lscan4.dat
+lscan4 table: ne/lscan4.dat
+lscan4 table: ne/lscan4.dat
+lscan4 table: ne/lscan4.dat
+lscan4 table: ne/lscan4.dat
+conv4 table: ne/conv4.dat
+dscan4 table: ne/dscan4.dat
+dscan4 table: ne/dscan4.dat
+dscan4 table: ne/dscan4_L8.0.dat
+dscan4 table: ne/dscan4_L6.8.dat
+polish4 table: ne/polish4.dat
+polishx table: ne/polishx.dat
+polishx table: ne/polishx.dat
+six table: ne/six.dat
+paper table: ne/paper.dat
+spin table: ne/spin.dat
+mit table: ne/mit.dat
